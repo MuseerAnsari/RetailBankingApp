@@ -24,7 +24,6 @@
 		9C3A0E9D30DBC18B0092791B /* ErrorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0E9C30DBC18B0092791B /* ErrorView.swift */; };
 		9C3A0EA130DBC1E40092791B /* CustomerDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0EA030DBC1E40092791B /* CustomerDTO.swift */; };
 		9C3A0EA430DBC2010092791B /* CustomerRepositoryImpl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0EA330DBC2010092791B /* CustomerRepositoryImpl.swift */; };
-		9C3A0EAB30DBC2150092791B /* RetailBankingAppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0EA930DBC2150092791B /* RetailBankingAppUITests.swift */; };
 		9C3A0EAD30DBC2210092791B /* CustomerAPIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0EAC30DBC2210092791B /* CustomerAPIService.swift */; };
 		9C3A0EAF30DBC22A0092791B /* NetworkClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0EAE30DBC22A0092791B /* NetworkClient.swift */; };
 		9C3A0EB230DBC24B0092791B /* MockAccountData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0EB130DBC24B0092791B /* MockAccountData.swift */; };
@@ -44,6 +43,7 @@
 		9C3A0ED730DBE9F50092791B /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0ED630DBE9F50092791B /* MainTabView.swift */; };
 		9C3A0ED930DBED660092791B /* LoginUseCaseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0ED830DBED660092791B /* LoginUseCaseTests.swift */; };
 		9C3A0EDB30DBEE380092791B /* HomeViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0EDA30DBEE380092791B /* HomeViewModelTests.swift */; };
+		9C3A0EDD30DBF0330092791B /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 9C3A0EDC30DBF0330092791B /* README.md */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -81,7 +81,6 @@
 		9C3A0E9C30DBC18B0092791B /* ErrorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorView.swift; sourceTree = "<group>"; };
 		9C3A0EA030DBC1E40092791B /* CustomerDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomerDTO.swift; sourceTree = "<group>"; };
 		9C3A0EA330DBC2010092791B /* CustomerRepositoryImpl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomerRepositoryImpl.swift; sourceTree = "<group>"; };
-		9C3A0EA930DBC2150092791B /* RetailBankingAppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RetailBankingAppUITests.swift; sourceTree = "<group>"; };
 		9C3A0EAC30DBC2210092791B /* CustomerAPIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomerAPIService.swift; sourceTree = "<group>"; };
 		9C3A0EAE30DBC22A0092791B /* NetworkClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkClient.swift; sourceTree = "<group>"; };
 		9C3A0EB130DBC24B0092791B /* MockAccountData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockAccountData.swift; sourceTree = "<group>"; };
@@ -101,6 +100,7 @@
 		9C3A0ED630DBE9F50092791B /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
 		9C3A0ED830DBED660092791B /* LoginUseCaseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginUseCaseTests.swift; sourceTree = "<group>"; };
 		9C3A0EDA30DBEE380092791B /* HomeViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModelTests.swift; sourceTree = "<group>"; };
+		9C3A0EDC30DBF0330092791B /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		9CFC025230DB939500CECB76 /* RetailBankingApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RetailBankingApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		9CFC025F30DB939700CECB76 /* RetailBankingAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RetailBankingAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		9CFC026930DB939700CECB76 /* RetailBankingAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RetailBankingAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -142,11 +142,12 @@
 		9C3A0E7930DBC0830092791B /* App */ = {
 			isa = PBXGroup;
 			children = (
-				9C3A0E7630DBC0830092791B /* Assets.xcassets */,
 				9C3A0E7830DBC0830092791B /* RetailBankingAppApp.swift */,
 				9C3A0EC530DBCB680092791B /* AppRootView.swift */,
 				9C3A0E7F30DBC0AB0092791B /* AppDependencies.swift */,
 				9C3A0E7D30DBC09F0092791B /* AppCoordinator.swift */,
+				9C3A0E7630DBC0830092791B /* Assets.xcassets */,
+				9C3A0ED230DBDB0B0092791B /* Launch Screen.storyboard */,
 			);
 			path = App;
 			sourceTree = "<group>";
@@ -258,14 +259,6 @@
 			path = RetailBankingAppTests;
 			sourceTree = "<group>";
 		};
-		9C3A0EAA30DBC2150092791B /* RetailBankingAppUITests */ = {
-			isa = PBXGroup;
-			children = (
-				9C3A0EA930DBC2150092791B /* RetailBankingAppUITests.swift */,
-			);
-			path = RetailBankingAppUITests;
-			sourceTree = "<group>";
-		};
 		9C3A0EB030DBC2330092791B /* Mock */ = {
 			isa = PBXGroup;
 			children = (
@@ -325,14 +318,13 @@
 		9CFC024930DB939500CECB76 = {
 			isa = PBXGroup;
 			children = (
-				9C3A0ED230DBDB0B0092791B /* Launch Screen.storyboard */,
 				9C3A0E7930DBC0830092791B /* App */,
 				9C3A0EB330DBC25A0092791B /* Core */,
 				9C3A0EBC30DBC38E0092791B /* Domain */,
 				9C3A0E9E30DBC1B80092791B /* Data */,
 				9C3A0E7530DBC0610092791B /* Presentation */,
 				9C3A0EA730DBC2120092791B /* RetailBankingAppTests */,
-				9C3A0EAA30DBC2150092791B /* RetailBankingAppUITests */,
+				9C3A0EDC30DBF0330092791B /* README.md */,
 				9CFC025330DB939500CECB76 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -449,6 +441,7 @@
 		9CFC025030DB939500CECB76 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			files = (
+				9C3A0EDD30DBF0330092791B /* README.md in Resources */,
 				9C3A0ED330DBDB0B0092791B /* Launch Screen.storyboard in Resources */,
 				9C3A0E7A30DBC0830092791B /* Assets.xcassets in Resources */,
 			);
@@ -513,7 +506,6 @@
 		9CFC026530DB939700CECB76 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			files = (
-				9C3A0EAB30DBC2150092791B /* RetailBankingAppUITests.swift in Sources */,
 			);
 		};
 /* End PBXSourcesBuildPhase section */
