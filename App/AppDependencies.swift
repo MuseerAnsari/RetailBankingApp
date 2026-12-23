@@ -44,8 +44,7 @@ final class AppDependencies {
     func makeProfileViewModel(
         coordinator: AppCoordinator
     ) -> ProfileViewModel {
-        ProfileViewModel(customerStore: customerStore, coordinator: coordinator
-        )
+        ProfileViewModel(customerStore: customerStore, coordinator: coordinator)
     }
     
 }

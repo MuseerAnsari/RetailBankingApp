@@ -14,7 +14,7 @@ enum MockAccountData {
             id: "1",
             accountName: "Current Account",
             accountNumber: "****1234",
-            balance: Decimal(string: "5250.00")!,
+            balance: Decimal(string: "5250.00") ?? .zero,
             accountType: .current
         ),
 
@@ -22,7 +22,7 @@ enum MockAccountData {
             id: "2",
             accountName: "Savings Account",
             accountNumber: "****5678",
-            balance: Decimal(string: "12750.00")!,
+            balance: Decimal(string: "12750.00") ?? .zero,
             accountType: .savings
         ),
 
@@ -30,7 +30,7 @@ enum MockAccountData {
             id: "3",
             accountName: "Credit Card",
             accountNumber: "****9012",
-            balance: Decimal(string: "1200.00")!,
+            balance: Decimal(string: "1200.00") ?? .zero,
             accountType: .creditCard
         )
     ]

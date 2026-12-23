@@ -29,6 +29,7 @@ struct AccountCardView: View {
                 Image(systemName: accountIcon(for: account))
                     .font(.title2)
                     .foregroundStyle(.blue)
+                    .accessibilityHidden(true)
             }
             
             Divider()

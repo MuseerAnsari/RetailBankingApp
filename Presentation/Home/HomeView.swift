@@ -98,10 +98,14 @@ struct HomeView: View {
                 .font(.title2.bold())
             
             ForEach(viewModel.accounts) { account in
-                AccountCardView(account: account)
-                    .onTapGesture {
-                        homeCoordinator.showAccountDetails(account)
-                    }
+                Button {
+                    homeCoordinator.showAccountDetails(account)
+                } label: {
+                    AccountCardView(account: account)
+                }
+                .buttonStyle(.plain)
+                .accessibilityLabel("\(account.accountName), ending in \(account.lastFourDigits)")
+                .accessibilityHint("Opens account details")
             }
         }
     }

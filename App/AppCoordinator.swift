@@ -23,6 +23,9 @@ final class AppCoordinator {
     /// Determines which root screen should be displayed.
     var route: AppRoute = .splash
 
+    /// Changes whenever authentication starts or ends, allowing session-bound views to reload.
+    private(set) var sessionID = UUID()
+
     /// Indicates whether a previous login can be restored.
     var hasActiveSession: Bool {
         UserDefaults.standard.bool(forKey: sessionKey)
@@ -31,6 +34,7 @@ final class AppCoordinator {
     /// Called after successful authentication.
     func startSession() {
         UserDefaults.standard.set(true, forKey: sessionKey)
+        sessionID = UUID()
         showHome()
     }
 
@@ -47,6 +51,7 @@ final class AppCoordinator {
     /// Called when the user logs out.
     func logout() {
         UserDefaults.standard.removeObject(forKey: sessionKey)
+        sessionID = UUID()
         showLogin()
     }
 }

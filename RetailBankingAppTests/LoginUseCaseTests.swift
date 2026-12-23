@@ -61,4 +61,22 @@ struct LoginUseCaseTests {
         // Repository should not be called for invalid input.
         #expect(!repository.loginCalled)
     }
+
+    @Test("Logout clears the persisted session")
+    @MainActor
+    func logoutClearsPersistedSession() {
+        let coordinator = AppCoordinator()
+        coordinator.startSession()
+
+        #expect(coordinator.hasActiveSession)
+
+        coordinator.logout()
+
+        #expect(!coordinator.hasActiveSession)
+        if case .login = coordinator.route {
+            #expect(true)
+        } else {
+            Issue.record("Logout should return to the login route.")
+        }
+    }
 }

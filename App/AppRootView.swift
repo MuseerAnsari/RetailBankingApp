@@ -52,6 +52,7 @@ struct AppRootView: View {
                     profileViewModel: profileViewModel,
                     coordinator: coordinator
                 )
+                .id(coordinator.sessionID)
             }
         }
         // Animate transitions between Login and Home.

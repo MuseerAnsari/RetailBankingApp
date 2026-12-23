@@ -19,6 +19,10 @@ The application demonstrates clean architecture, MVVM, REST API integration, moc
 - Async/await networking.
 - Loading and error states.
 - Retry functionality.
+- Pull-to-refresh customer data.
+- Mock session persistence with logout.
+- Account details navigation.
+- Accessibility labels for account actions.
 - Unit tests using Apple's Swift Testing framework.
 
 ## Technology Stack
@@ -108,13 +112,14 @@ Tests cover:
 - Empty username validation.
 - Successful customer data loading.
 - Customer data loading failure.
+- Logout clears the persisted mock session.
 
 Fake repositories are injected into the use cases and ViewModels to avoid real network dependencies during these tests.
 Run tests using:
 `Cmd + U`
 
 ## Build Instructions
-1. Open `RetailBanking.xcodeproj` in Xcode 27.
+1. Open the provided Xcode project in Xcode 27.
 2. Select the RetailBanking application scheme.
 3. Select an iOS Simulator or connected device.
 4. Build and run using `Cmd + R`.
@@ -136,15 +141,14 @@ Run tests using:
 - JSONPlaceholder provides sample customer data, not banking information.
 - Payments and Cards screens are placeholders.
 - No real financial transactions are supported.
-- No persistent user session or production security implementation is included.
+- Session persistence is a mock UserDefaults flag, not production authentication or secure token storage.
 
 ## Future Improvements
 
 - Integrate real authentication and account APIs.
 - Implement transaction history.
 - Add payment functionality with appropriate security controls.
-- Introduce persistent session management.
-- Add UI tests and accessibility improvements.
+- Add UI tests and expand accessibility coverage.
 - Expand network and repository test coverage.
 
 ## Disclaimer

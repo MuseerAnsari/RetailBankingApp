@@ -9,15 +9,12 @@ import SwiftUI
 
 struct MainTabView: View {
     
-    @State private var selectedTab = 0
-
     let viewModel: HomeViewModel
     let profileViewModel: ProfileViewModel
     let coordinator: AppCoordinator
     
     var body: some View {
-        TabView(selection: $selectedTab) {
-            
+        TabView {
             // Existing dashboard.
             HomeView(
                 viewModel: viewModel,

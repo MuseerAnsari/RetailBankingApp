@@ -25,4 +25,9 @@ struct BankAccount: Identifiable, Hashable {
     var isCreditCard: Bool {
         accountType == .creditCard
     }
+
+    /// Returns only the non-sensitive digits used in accessibility text.
+    var lastFourDigits: String {
+        String(accountNumber.suffix(4))
+    }
 }
