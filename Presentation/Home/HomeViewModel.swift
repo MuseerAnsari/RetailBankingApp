@@ -17,7 +17,9 @@ final class HomeViewModel {
     private(set) var accounts: [BankAccount] = []
     private(set) var isLoading = false
     private(set) var errorMessage: String?
-
+    // Prevent multiple refresh operations from running simultaneously.
+    private(set) var isRefreshing = false
+    
     // MARK: - Dependencies
 
     private let getCustomerUseCase: GetCustomerUseCase
@@ -49,6 +51,29 @@ final class HomeViewModel {
         }
     }
 
+    /// Refreshes dashboard data while keeping the existing dashboard visible.
+    func refreshDashboard() async {
+
+        // Avoid overlapping initial loading and refresh operations.
+        guard !isLoading, !isRefreshing else { return }
+
+        isRefreshing = true
+        errorMessage = nil
+
+        defer {
+            isRefreshing = false
+        }
+
+        do {
+            // Fetch the latest customer information.
+            customer = try await getCustomerUseCase.execute()
+        } catch {
+            // Preserve existing dashboard data if refreshing fails.
+            errorMessage = error.localizedDescription
+        }
+    }
+
+    
     // MARK: - Retry
 
     func retry() async {

@@ -57,6 +57,9 @@ struct HomeView: View {
             }
             .padding()
         }
+        .refreshable {
+            await viewModel.refreshDashboard()
+        }
     }
 
     // MARK: - Customer Section

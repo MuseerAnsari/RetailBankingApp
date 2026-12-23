@@ -9,12 +9,14 @@
 import SwiftUI
 
 @MainActor
+// Entry point for managing the application's root-level navigation and shared ViewModels.
 struct AppRootView: View {
 
-    // Owns the application's root navigation state.
+    // Maintains the application's root navigation state.
     @State private var coordinator: AppCoordinator
 
-    // Keep one ViewModel instance during the root view's lifetime.
+    // Shared ViewModel instances owned by the root view.
+    // They remain alive while AppRootView is alive.
     @State private var loginViewModel: LoginViewModel
     @State private var homeViewModel: HomeViewModel
 
@@ -22,7 +24,8 @@ struct AppRootView: View {
 
         let coordinator = AppCoordinator()
         let dependencies = AppDependencies()
-
+        
+        // Store the coordinator in SwiftUI-managed state.
         _coordinator = State(initialValue: coordinator)
         _loginViewModel = State(initialValue: dependencies.makeLoginViewModel(coordinator: coordinator))
         _homeViewModel = State(initialValue: dependencies.makeHomeViewModel())
@@ -31,7 +34,7 @@ struct AppRootView: View {
     var body: some View {
 
         Group {
-
+            // Render the appropriate screen based on the current route.
             switch coordinator.route {
                 
             case .splash:
@@ -59,8 +62,8 @@ struct AppRootView: View {
     @MainActor
     private func initializeApplication() async {
         
-        // No artificial delay or unnecessary network request.
-        // For this assignment, there is no persisted session.
+        // No persisted authentication session is required
+        // for the current assignment, so show the login screen.
         coordinator.showLogin()
     }
     

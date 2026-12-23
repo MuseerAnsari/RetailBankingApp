@@ -164,6 +164,7 @@
 				9C3A0ED630DBE9F50092791B /* MainTabView.swift */,
 				9C3A0E8A30DBC1170092791B /* HomeView.swift */,
 				9C3A0E8C30DBC1200092791B /* HomeViewModel.swift */,
+				9C3A0EDF30DC23B60092791B /* Components */,
 			);
 			path = Home;
 			sourceTree = "<group>";
@@ -195,7 +196,6 @@
 		9C3A0E9730DBC16C0092791B /* Components */ = {
 			isa = PBXGroup;
 			children = (
-				9C3A0E9830DBC1790092791B /* AccountCardView.swift */,
 				9C3A0E9C30DBC18B0092791B /* ErrorView.swift */,
 			);
 			path = Components;
@@ -300,12 +300,20 @@
 			path = Core;
 			sourceTree = "<group>";
 		};
+		9C3A0EDF30DC23B60092791B /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				9C3A0E9830DBC1790092791B /* AccountCardView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
 		9CFC024930DB939500CECB76 = {
 			isa = PBXGroup;
 			children = (
 				9C3A0E7930DBC0830092791B /* App */,
-				9C3A0EBC30DBC38E0092791B /* Domain */,
 				9C3A0EDE30DC0FDF0092791B /* Core */,
+				9C3A0EBC30DBC38E0092791B /* Domain */,
 				9C3A0E9E30DBC1B80092791B /* Data */,
 				9C3A0E7530DBC0610092791B /* Presentation */,
 				9C3A0EA730DBC2120092791B /* RetailBankingAppTests */,
@@ -634,6 +642,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "My Bank";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
@@ -682,6 +691,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "My Bank";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;

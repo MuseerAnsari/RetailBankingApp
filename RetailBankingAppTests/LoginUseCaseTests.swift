@@ -30,8 +30,8 @@ struct LoginUseCaseTests {
     func loginWithValidCredentialsSucceeds() async throws {
 
         // Arrange
-        let repository = FakeAuthenticationRepository()
-        let useCase = LoginUseCase(repository: repository)
+        let repository = await FakeAuthenticationRepository()
+        let useCase = await LoginUseCase(repository: repository)
 
         // Act
         try await useCase.execute(
@@ -47,8 +47,8 @@ struct LoginUseCaseTests {
     func loginWithEmptyUsernameFails() async {
 
         // Arrange
-        let repository = FakeAuthenticationRepository()
-        let useCase = LoginUseCase(repository: repository)
+        let repository = await FakeAuthenticationRepository()
+        let useCase = await LoginUseCase(repository: repository)
 
         // Act & Assert
         await #expect(throws: LoginError.emptyUsername) {
