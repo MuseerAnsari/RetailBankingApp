@@ -8,7 +8,7 @@
 import Foundation
 
 // Represents a bank account displayed on the Home screen.
-struct BankAccount: Identifiable {
+struct BankAccount: Identifiable, Hashable {
     let id: String
     let accountName: String
     let accountNumber: String

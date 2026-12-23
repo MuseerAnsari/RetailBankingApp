@@ -21,7 +21,7 @@ struct MainTabView: View {
             // Existing dashboard.
             HomeView(
                 viewModel: viewModel,
-                coordinator: coordinator
+                appCoordinator: coordinator
             )
             .tabItem {
                 Label("Home", systemImage: "house.fill")
