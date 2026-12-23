@@ -145,6 +145,10 @@
 				9C3A0EC530DBCB680092791B /* AppRootView.swift */,
 				9C3A0E7F30DBC0AB0092791B /* AppDependencies.swift */,
 				9C3A0E7D30DBC09F0092791B /* AppCoordinator.swift */,
+				9C3A0EDE30DC0FDF0092791B /* Core */,
+				9C3A0EBC30DBC38E0092791B /* Domain */,
+				9C3A0E9E30DBC1B80092791B /* Data */,
+				9C3A0E7530DBC0610092791B /* Presentation */,
 				9C3A0E7630DBC0830092791B /* Assets.xcassets */,
 				9C3A0ED230DBDB0B0092791B /* Launch Screen.storyboard */,
 			);
@@ -343,10 +347,6 @@
 			isa = PBXGroup;
 			children = (
 				9C3A0E7930DBC0830092791B /* App */,
-				9C3A0EDE30DC0FDF0092791B /* Core */,
-				9C3A0EBC30DBC38E0092791B /* Domain */,
-				9C3A0E9E30DBC1B80092791B /* Data */,
-				9C3A0E7530DBC0610092791B /* Presentation */,
 				9C3A0EA730DBC2120092791B /* RetailBankingAppTests */,
 				9C3A0EDC30DBF0330092791B /* README.md */,
 				9CFC025330DB939500CECB76 /* Products */,

@@ -45,15 +45,28 @@ Development environment: Xcode 27.0
 
 ## Architecture
 The application follows Clean Architecture with MVVM.
-### Presentation Layer
-Responsible for displaying UI and managing presentation state.
-- Views
-- ViewModels
+
+### App Layer
+Composes application dependencies and controls root-level navigation.
+- RetailBankingAppApp
+- AppRootView
 - AppCoordinator
-- MainTabView
+- AppDependencies
+
+### Core Layer
+Contains shared state and reusable UI components.
+- CustomerStore
+- ErrorView
+
+### Presentation Layer
+Responsible for feature UI, presentation state, and feature navigation.
+- Authentication views and view models
+- Home views, view models, components, and navigation
+- Profile views and view models
+- Payments and Cards placeholder views
 
 ### Domain Layer
-Contains application business logic and domain models.
+Contains application business logic, domain models, and repository contracts.
 - Customer
 - BankAccount
 - AuthenticationRepository
@@ -62,13 +75,16 @@ Contains application business logic and domain models.
 - GetCustomerUseCase
 
 ### Data Layer
-Responsible for networking, data mapping, and mock data.
+Responsible for networking, API models, data mapping, repository implementations, and mock data.
 - NetworkClient
 - CustomerAPIService
 - CustomerDTO
 - CustomerRepositoryImpl
 - MockAuthenticationRepository
 - MockAccountData
+
+### Tests
+`RetailBankingAppTests` contains Swift Testing tests with fake repositories so test runs do not depend on the network.
 
 ### Core Application Flow
 View → ViewModel → Use Case → Repository → Data Source
