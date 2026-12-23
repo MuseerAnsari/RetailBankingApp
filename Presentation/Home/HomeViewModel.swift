@@ -25,7 +25,7 @@ final class HomeViewModel {
     init(getCustomerUseCase: GetCustomerUseCase) {
         self.getCustomerUseCase = getCustomerUseCase
 
-        // Account information is currently provided locally.
+        // Account information is provided locally.
         self.accounts = MockAccountData.accounts
     }
 

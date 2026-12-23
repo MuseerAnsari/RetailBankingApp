@@ -31,10 +31,16 @@ struct LoginView: View {
                 TextField("Username", text: $viewModel.username)
                     .textInputAutocapitalization(.never)
                     .autocorrectionDisabled()
-                    .textFieldStyle(.roundedBorder)
-
+                    .padding(.horizontal, 12)
+                    .frame(height: 55)
+                    .background(Color(.systemGray6))
+                    .clipShape(RoundedRectangle(cornerRadius: 8))
+                
                 SecureField("Password", text: $viewModel.password)
-                    .textFieldStyle(.roundedBorder)
+                    .padding(.horizontal, 12)
+                    .frame(height: 55)
+                    .background(Color(.systemGray6))
+                    .clipShape(RoundedRectangle(cornerRadius: 8))
             }
 
             if let error = viewModel.errorMessage {

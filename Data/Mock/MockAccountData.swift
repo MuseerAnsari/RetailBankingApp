@@ -8,8 +8,7 @@
 import Foundation
 
 enum MockAccountData {
-
-    // Local account data used for this coding assessment.
+    // Local account data used for only coding assessment.
     static let accounts: [BankAccount] = [
         BankAccount(
             id: "1",

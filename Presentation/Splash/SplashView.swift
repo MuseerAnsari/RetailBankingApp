@@ -13,7 +13,7 @@ struct SplashView: View {
 
         ZStack {
 
-            // Banking brand background.
+            // Brand background.
             Color.blue
                 .ignoresSafeArea()
 
@@ -27,10 +27,6 @@ struct SplashView: View {
                 Text("Retail Banking")
                     .font(.largeTitle.bold())
                     .foregroundStyle(.white)
-
-                Text("Banking made simple")
-                    .font(.subheadline)
-                    .foregroundStyle(.white.opacity(0.8))
             }
         }
     }

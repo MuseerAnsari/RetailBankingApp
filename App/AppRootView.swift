@@ -14,9 +14,8 @@ struct AppRootView: View {
     // Owns the application's root navigation state.
     @State private var coordinator: AppCoordinator
 
-    // Keep one LoginViewModel instance during the root view's lifetime.
+    // Keep one ViewModel instance during the root view's lifetime.
     @State private var loginViewModel: LoginViewModel
-    
     @State private var homeViewModel: HomeViewModel
 
     init() {
@@ -24,19 +23,9 @@ struct AppRootView: View {
         let coordinator = AppCoordinator()
         let dependencies = AppDependencies()
 
-        _coordinator = State(
-            initialValue: coordinator
-        )
-
-        _loginViewModel = State(
-            initialValue: dependencies.makeLoginViewModel(
-                coordinator: coordinator
-            )
-        )
-        
-        _homeViewModel = State(
-            initialValue: dependencies.makeHomeViewModel()
-        )
+        _coordinator = State(initialValue: coordinator)
+        _loginViewModel = State(initialValue: dependencies.makeLoginViewModel(coordinator: coordinator))
+        _homeViewModel = State(initialValue: dependencies.makeHomeViewModel())
     }
 
     var body: some View {
