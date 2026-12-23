@@ -1,0 +1,53 @@
+//
+//  AppRootView.swift
+//  RetailBankingApp
+//
+//  Created by Museer Ansari on 23/12/26.
+//
+
+
+import SwiftUI
+
+@MainActor
+struct AppRootView: View {
+
+    // Owns the application's root navigation state.
+    @State private var coordinator: AppCoordinator
+
+    // Keep one LoginViewModel instance during the root view's lifetime.
+    @State private var loginViewModel: LoginViewModel
+
+    init() {
+
+        let coordinator = AppCoordinator()
+        let dependencies = AppDependencies()
+
+        _coordinator = State(
+            initialValue: coordinator
+        )
+
+        _loginViewModel = State(
+            initialValue: dependencies.makeLoginViewModel(
+                coordinator: coordinator
+            )
+        )
+    }
+
+    var body: some View {
+
+        Group {
+
+            switch coordinator.route {
+
+            case .login:
+                LoginView(viewModel: loginViewModel)
+
+            case .home:
+                HomeView(coordinator: coordinator)
+            }
+        }
+        // Animate transitions between Login and Home.
+        .animation(.easeInOut, value: coordinator.route)
+    }
+}
+

@@ -6,6 +6,39 @@
 	objectVersion = 110;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		9C3A0E7A30DBC0830092791B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9C3A0E7630DBC0830092791B /* Assets.xcassets */; };
+		9C3A0E7C30DBC0830092791B /* RetailBankingAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0E7830DBC0830092791B /* RetailBankingAppApp.swift */; };
+		9C3A0E7E30DBC09F0092791B /* AppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0E7D30DBC09F0092791B /* AppCoordinator.swift */; };
+		9C3A0E8030DBC0AB0092791B /* AppDependencies.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0E7F30DBC0AB0092791B /* AppDependencies.swift */; };
+		9C3A0E8330DBC0CF0092791B /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0E8230DBC0CF0092791B /* SplashView.swift */; };
+		9C3A0E8630DBC0F00092791B /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0E8530DBC0F00092791B /* LoginView.swift */; };
+		9C3A0E8830DBC0FA0092791B /* LoginViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0E8730DBC0FA0092791B /* LoginViewModel.swift */; };
+		9C3A0E8B30DBC1170092791B /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0E8A30DBC1170092791B /* HomeView.swift */; };
+		9C3A0E8D30DBC1200092791B /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0E8C30DBC1200092791B /* HomeViewModel.swift */; };
+		9C3A0E9030DBC1330092791B /* PaymentsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0E8F30DBC1330092791B /* PaymentsView.swift */; };
+		9C3A0E9330DBC1500092791B /* CardsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0E9230DBC1500092791B /* CardsView.swift */; };
+		9C3A0E9630DBC1620092791B /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0E9530DBC1620092791B /* ProfileView.swift */; };
+		9C3A0E9930DBC1790092791B /* AccountCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0E9830DBC1790092791B /* AccountCardView.swift */; };
+		9C3A0E9B30DBC1830092791B /* LoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0E9A30DBC1830092791B /* LoadingView.swift */; };
+		9C3A0E9D30DBC18B0092791B /* ErrorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0E9C30DBC18B0092791B /* ErrorView.swift */; };
+		9C3A0EA130DBC1E40092791B /* CustomerDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0EA030DBC1E40092791B /* CustomerDTO.swift */; };
+		9C3A0EA430DBC2010092791B /* CustomerRepositoryImpl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0EA330DBC2010092791B /* CustomerRepositoryImpl.swift */; };
+		9C3A0EA830DBC2120092791B /* RetailBankingAppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0EA630DBC2120092791B /* RetailBankingAppTests.swift */; };
+		9C3A0EAB30DBC2150092791B /* RetailBankingAppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0EA930DBC2150092791B /* RetailBankingAppUITests.swift */; };
+		9C3A0EAD30DBC2210092791B /* CustomerAPIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0EAC30DBC2210092791B /* CustomerAPIService.swift */; };
+		9C3A0EAF30DBC22A0092791B /* NetworkClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0EAE30DBC22A0092791B /* NetworkClient.swift */; };
+		9C3A0EB230DBC24B0092791B /* MockAccountData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0EB130DBC24B0092791B /* MockAccountData.swift */; };
+		9C3A0EB530DBC2770092791B /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0EB430DBC2770092791B /* Constants.swift */; };
+		9C3A0EB730DBC2800092791B /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0EB630DBC2800092791B /* Extensions.swift */; };
+		9C3A0EB930DBC2870092791B /* Utilities.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0EB830DBC2870092791B /* Utilities.swift */; };
+		9C3A0EBB30DBC2930092791B /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0EBA30DBC2930092791B /* Theme.swift */; };
+		9C3A0EBF30DBC3C40092791B /* AuthenticationRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0EBE30DBC3C40092791B /* AuthenticationRepository.swift */; };
+		9C3A0EC230DBC4930092791B /* LoginUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0EC130DBC4930092791B /* LoginUseCase.swift */; };
+		9C3A0EC430DBC4FC0092791B /* MockAuthenticationRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0EC330DBC4FC0092791B /* MockAuthenticationRepository.swift */; };
+		9C3A0EC630DBCB680092791B /* AppRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0EC530DBCB680092791B /* AppRootView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		9CFC026030DB939700CECB76 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -24,28 +57,40 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		9C3A0E7630DBC0830092791B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9C3A0E7830DBC0830092791B /* RetailBankingAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RetailBankingAppApp.swift; sourceTree = "<group>"; };
+		9C3A0E7D30DBC09F0092791B /* AppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCoordinator.swift; sourceTree = "<group>"; };
+		9C3A0E7F30DBC0AB0092791B /* AppDependencies.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDependencies.swift; sourceTree = "<group>"; };
+		9C3A0E8230DBC0CF0092791B /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		9C3A0E8530DBC0F00092791B /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		9C3A0E8730DBC0FA0092791B /* LoginViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewModel.swift; sourceTree = "<group>"; };
+		9C3A0E8A30DBC1170092791B /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		9C3A0E8C30DBC1200092791B /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		9C3A0E8F30DBC1330092791B /* PaymentsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaymentsView.swift; sourceTree = "<group>"; };
+		9C3A0E9230DBC1500092791B /* CardsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardsView.swift; sourceTree = "<group>"; };
+		9C3A0E9530DBC1620092791B /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		9C3A0E9830DBC1790092791B /* AccountCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountCardView.swift; sourceTree = "<group>"; };
+		9C3A0E9A30DBC1830092791B /* LoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingView.swift; sourceTree = "<group>"; };
+		9C3A0E9C30DBC18B0092791B /* ErrorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorView.swift; sourceTree = "<group>"; };
+		9C3A0EA030DBC1E40092791B /* CustomerDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomerDTO.swift; sourceTree = "<group>"; };
+		9C3A0EA330DBC2010092791B /* CustomerRepositoryImpl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomerRepositoryImpl.swift; sourceTree = "<group>"; };
+		9C3A0EA630DBC2120092791B /* RetailBankingAppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RetailBankingAppTests.swift; sourceTree = "<group>"; };
+		9C3A0EA930DBC2150092791B /* RetailBankingAppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RetailBankingAppUITests.swift; sourceTree = "<group>"; };
+		9C3A0EAC30DBC2210092791B /* CustomerAPIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomerAPIService.swift; sourceTree = "<group>"; };
+		9C3A0EAE30DBC22A0092791B /* NetworkClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkClient.swift; sourceTree = "<group>"; };
+		9C3A0EB130DBC24B0092791B /* MockAccountData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockAccountData.swift; sourceTree = "<group>"; };
+		9C3A0EB430DBC2770092791B /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		9C3A0EB630DBC2800092791B /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		9C3A0EB830DBC2870092791B /* Utilities.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Utilities.swift; sourceTree = "<group>"; };
+		9C3A0EBA30DBC2930092791B /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		9C3A0EBE30DBC3C40092791B /* AuthenticationRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthenticationRepository.swift; sourceTree = "<group>"; };
+		9C3A0EC130DBC4930092791B /* LoginUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginUseCase.swift; sourceTree = "<group>"; };
+		9C3A0EC330DBC4FC0092791B /* MockAuthenticationRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockAuthenticationRepository.swift; sourceTree = "<group>"; };
+		9C3A0EC530DBCB680092791B /* AppRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRootView.swift; sourceTree = "<group>"; };
 		9CFC025230DB939500CECB76 /* RetailBankingApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RetailBankingApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		9CFC025F30DB939700CECB76 /* RetailBankingAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RetailBankingAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		9CFC026930DB939700CECB76 /* RetailBankingAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RetailBankingAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		9CFC025430DB939500CECB76 /* RetailBankingApp */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = RetailBankingApp;
-			sourceTree = "<group>";
-		};
-		9CFC026230DB939700CECB76 /* RetailBankingAppTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = RetailBankingAppTests;
-			sourceTree = "<group>";
-		};
-		9CFC026C30DB939700CECB76 /* RetailBankingAppUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = RetailBankingAppUITests;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		9CFC024F30DB939500CECB76 /* Frameworks */ = {
@@ -66,12 +111,199 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		9C3A0E7530DBC0610092791B /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				9C3A0E8130DBC0C30092791B /* Splash */,
+				9C3A0E8430DBC0DE0092791B /* Authentication */,
+				9C3A0E8930DBC10A0092791B /* Home */,
+				9C3A0E9430DBC1590092791B /* Profile */,
+				9C3A0E8E30DBC1290092791B /* Payments */,
+				9C3A0E9130DBC1400092791B /* Cards */,
+				9C3A0E9730DBC16C0092791B /* Components */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		9C3A0E7930DBC0830092791B /* App */ = {
+			isa = PBXGroup;
+			children = (
+				9C3A0E7630DBC0830092791B /* Assets.xcassets */,
+				9C3A0E7830DBC0830092791B /* RetailBankingAppApp.swift */,
+				9C3A0EC530DBCB680092791B /* AppRootView.swift */,
+				9C3A0E7D30DBC09F0092791B /* AppCoordinator.swift */,
+				9C3A0E7F30DBC0AB0092791B /* AppDependencies.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		9C3A0E8130DBC0C30092791B /* Splash */ = {
+			isa = PBXGroup;
+			children = (
+				9C3A0E8230DBC0CF0092791B /* SplashView.swift */,
+			);
+			path = Splash;
+			sourceTree = "<group>";
+		};
+		9C3A0E8430DBC0DE0092791B /* Authentication */ = {
+			isa = PBXGroup;
+			children = (
+				9C3A0E8530DBC0F00092791B /* LoginView.swift */,
+				9C3A0E8730DBC0FA0092791B /* LoginViewModel.swift */,
+			);
+			path = Authentication;
+			sourceTree = "<group>";
+		};
+		9C3A0E8930DBC10A0092791B /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				9C3A0E8A30DBC1170092791B /* HomeView.swift */,
+				9C3A0E8C30DBC1200092791B /* HomeViewModel.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		9C3A0E8E30DBC1290092791B /* Payments */ = {
+			isa = PBXGroup;
+			children = (
+				9C3A0E8F30DBC1330092791B /* PaymentsView.swift */,
+			);
+			path = Payments;
+			sourceTree = "<group>";
+		};
+		9C3A0E9130DBC1400092791B /* Cards */ = {
+			isa = PBXGroup;
+			children = (
+				9C3A0E9230DBC1500092791B /* CardsView.swift */,
+			);
+			path = Cards;
+			sourceTree = "<group>";
+		};
+		9C3A0E9430DBC1590092791B /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				9C3A0E9530DBC1620092791B /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		9C3A0E9730DBC16C0092791B /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				9C3A0E9830DBC1790092791B /* AccountCardView.swift */,
+				9C3A0E9A30DBC1830092791B /* LoadingView.swift */,
+				9C3A0E9C30DBC18B0092791B /* ErrorView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		9C3A0E9E30DBC1B80092791B /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				9C3A0E9F30DBC1D20092791B /* Models */,
+				9C3A0EA230DBC1ED0092791B /* Repositories */,
+				9C3A0EA530DBC20A0092791B /* Services */,
+				9C3A0EB030DBC2330092791B /* Mock */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		9C3A0E9F30DBC1D20092791B /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				9C3A0EA030DBC1E40092791B /* CustomerDTO.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		9C3A0EA230DBC1ED0092791B /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				9C3A0EA330DBC2010092791B /* CustomerRepositoryImpl.swift */,
+				9C3A0EC330DBC4FC0092791B /* MockAuthenticationRepository.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		9C3A0EA530DBC20A0092791B /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				9C3A0EAC30DBC2210092791B /* CustomerAPIService.swift */,
+				9C3A0EAE30DBC22A0092791B /* NetworkClient.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		9C3A0EA730DBC2120092791B /* RetailBankingAppTests */ = {
+			isa = PBXGroup;
+			children = (
+				9C3A0EA630DBC2120092791B /* RetailBankingAppTests.swift */,
+			);
+			path = RetailBankingAppTests;
+			sourceTree = "<group>";
+		};
+		9C3A0EAA30DBC2150092791B /* RetailBankingAppUITests */ = {
+			isa = PBXGroup;
+			children = (
+				9C3A0EA930DBC2150092791B /* RetailBankingAppUITests.swift */,
+			);
+			path = RetailBankingAppUITests;
+			sourceTree = "<group>";
+		};
+		9C3A0EB030DBC2330092791B /* Mock */ = {
+			isa = PBXGroup;
+			children = (
+				9C3A0EB130DBC24B0092791B /* MockAccountData.swift */,
+			);
+			path = Mock;
+			sourceTree = "<group>";
+		};
+		9C3A0EB330DBC25A0092791B /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				9C3A0EB430DBC2770092791B /* Constants.swift */,
+				9C3A0EB630DBC2800092791B /* Extensions.swift */,
+				9C3A0EB830DBC2870092791B /* Utilities.swift */,
+				9C3A0EBA30DBC2930092791B /* Theme.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		9C3A0EBC30DBC38E0092791B /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				9C3A0EBD30DBC3B20092791B /* Repositories */,
+				9C3A0EC030DBC47A0092791B /* UseCases */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		9C3A0EBD30DBC3B20092791B /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				9C3A0EBE30DBC3C40092791B /* AuthenticationRepository.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		9C3A0EC030DBC47A0092791B /* UseCases */ = {
+			isa = PBXGroup;
+			children = (
+				9C3A0EC130DBC4930092791B /* LoginUseCase.swift */,
+			);
+			path = UseCases;
+			sourceTree = "<group>";
+		};
 		9CFC024930DB939500CECB76 = {
 			isa = PBXGroup;
 			children = (
-				9CFC025430DB939500CECB76 /* RetailBankingApp */,
-				9CFC026230DB939700CECB76 /* RetailBankingAppTests */,
-				9CFC026C30DB939700CECB76 /* RetailBankingAppUITests */,
+				9C3A0E7930DBC0830092791B /* App */,
+				9C3A0EB330DBC25A0092791B /* Core */,
+				9C3A0EBC30DBC38E0092791B /* Domain */,
+				9C3A0E9E30DBC1B80092791B /* Data */,
+				9C3A0E7530DBC0610092791B /* Presentation */,
+				9C3A0EA730DBC2120092791B /* RetailBankingAppTests */,
+				9C3A0EAA30DBC2150092791B /* RetailBankingAppUITests */,
 				9CFC025330DB939500CECB76 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -99,9 +331,6 @@
 			);
 			buildRules = (
 			);
-			fileSystemSynchronizedGroups = (
-				9CFC025430DB939500CECB76 /* RetailBankingApp */,
-			);
 			name = RetailBankingApp;
 			productName = RetailBankingApp;
 			productReference = 9CFC025230DB939500CECB76 /* RetailBankingApp.app */;
@@ -120,9 +349,6 @@
 			dependencies = (
 				9CFC026130DB939700CECB76 /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				9CFC026230DB939700CECB76 /* RetailBankingAppTests */,
-			);
 			name = RetailBankingAppTests;
 			productName = RetailBankingAppTests;
 			productReference = 9CFC025F30DB939700CECB76 /* RetailBankingAppTests.xctest */;
@@ -140,9 +366,6 @@
 			);
 			dependencies = (
 				9CFC026B30DB939700CECB76 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				9CFC026C30DB939700CECB76 /* RetailBankingAppUITests */,
 			);
 			name = RetailBankingAppUITests;
 			productName = RetailBankingAppUITests;
@@ -197,6 +420,7 @@
 		9CFC025030DB939500CECB76 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			files = (
+				9C3A0E7A30DBC0830092791B /* Assets.xcassets in Resources */,
 			);
 		};
 		9CFC025D30DB939700CECB76 /* Resources */ = {
@@ -215,16 +439,45 @@
 		9CFC024E30DB939500CECB76 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			files = (
+				9C3A0E8030DBC0AB0092791B /* AppDependencies.swift in Sources */,
+				9C3A0E8B30DBC1170092791B /* HomeView.swift in Sources */,
+				9C3A0EB930DBC2870092791B /* Utilities.swift in Sources */,
+				9C3A0EBB30DBC2930092791B /* Theme.swift in Sources */,
+				9C3A0EC230DBC4930092791B /* LoginUseCase.swift in Sources */,
+				9C3A0E8330DBC0CF0092791B /* SplashView.swift in Sources */,
+				9C3A0EB230DBC24B0092791B /* MockAccountData.swift in Sources */,
+				9C3A0EC630DBCB680092791B /* AppRootView.swift in Sources */,
+				9C3A0E8D30DBC1200092791B /* HomeViewModel.swift in Sources */,
+				9C3A0E8830DBC0FA0092791B /* LoginViewModel.swift in Sources */,
+				9C3A0EAF30DBC22A0092791B /* NetworkClient.swift in Sources */,
+				9C3A0E7E30DBC09F0092791B /* AppCoordinator.swift in Sources */,
+				9C3A0EA130DBC1E40092791B /* CustomerDTO.swift in Sources */,
+				9C3A0EBF30DBC3C40092791B /* AuthenticationRepository.swift in Sources */,
+				9C3A0E9330DBC1500092791B /* CardsView.swift in Sources */,
+				9C3A0E8630DBC0F00092791B /* LoginView.swift in Sources */,
+				9C3A0E9030DBC1330092791B /* PaymentsView.swift in Sources */,
+				9C3A0E9630DBC1620092791B /* ProfileView.swift in Sources */,
+				9C3A0EB730DBC2800092791B /* Extensions.swift in Sources */,
+				9C3A0EA430DBC2010092791B /* CustomerRepositoryImpl.swift in Sources */,
+				9C3A0EC430DBC4FC0092791B /* MockAuthenticationRepository.swift in Sources */,
+				9C3A0E9930DBC1790092791B /* AccountCardView.swift in Sources */,
+				9C3A0EB530DBC2770092791B /* Constants.swift in Sources */,
+				9C3A0E9D30DBC18B0092791B /* ErrorView.swift in Sources */,
+				9C3A0EAD30DBC2210092791B /* CustomerAPIService.swift in Sources */,
+				9C3A0E9B30DBC1830092791B /* LoadingView.swift in Sources */,
+				9C3A0E7C30DBC0830092791B /* RetailBankingAppApp.swift in Sources */,
 			);
 		};
 		9CFC025B30DB939700CECB76 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			files = (
+				9C3A0EA830DBC2120092791B /* RetailBankingAppTests.swift in Sources */,
 			);
 		};
 		9CFC026530DB939700CECB76 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			files = (
+				9C3A0EAB30DBC2150092791B /* RetailBankingAppUITests.swift in Sources */,
 			);
 		};
 /* End PBXSourcesBuildPhase section */
@@ -372,6 +625,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -382,7 +636,7 @@
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.6;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 27.0;
@@ -416,6 +670,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -426,7 +681,7 @@
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.6;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 27.0;
