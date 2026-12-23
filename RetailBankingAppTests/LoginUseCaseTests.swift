@@ -93,10 +93,11 @@ struct LoginUseCaseTests {
     }
 
     @Test("Login propagates repository authentication failures")
+    @MainActor
     func loginWithInvalidCredentialsFails() async {
-        let repository = await FakeAuthenticationRepository()
+        let repository = FakeAuthenticationRepository()
         repository.shouldFail = true
-        let useCase = await LoginUseCase(repository: repository)
+        let useCase = LoginUseCase(repository: repository)
 
         await #expect(throws: LoginError.invalidCredentials) {
             try await useCase.execute(
