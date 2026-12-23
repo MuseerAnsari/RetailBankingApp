@@ -30,13 +30,6 @@ struct HomeView: View {
                 }
             }
             .navigationTitle("Home")
-            .toolbar {
-                ToolbarItem(placement: .topBarTrailing) {
-                    Button("Logout") {
-                        appCoordinator.logout()
-                    }
-                }
-            }
             // Maps Home routes to their destination screens.
             .navigationDestination(for: HomeRoute.self) { route in
                 switch route {

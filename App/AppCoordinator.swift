@@ -18,21 +18,35 @@ enum AppRoute {
 @Observable
 final class AppCoordinator {
 
+    private let sessionKey = "isAuthenticated"
+
     /// Determines which root screen should be displayed.
     var route: AppRoute = .splash
 
+    /// Indicates whether a previous login can be restored.
+    var hasActiveSession: Bool {
+        UserDefaults.standard.bool(forKey: sessionKey)
+    }
+
     /// Called after successful authentication.
+    func startSession() {
+        UserDefaults.standard.set(true, forKey: sessionKey)
+        showHome()
+    }
+
+    /// Displays the authenticated area without changing session persistence.
     func showHome() {
         route = .home
     }
 
-    /// Called when the user logs out.
+    /// Displays the login screen.
     func showLogin() {
         route = .login
     }
-    
+
     /// Called when the user logs out.
     func logout() {
-        route = .login
+        UserDefaults.standard.removeObject(forKey: sessionKey)
+        showLogin()
     }
 }

@@ -13,19 +13,21 @@ final class HomeViewModel {
 
     // MARK: - UI State
 
-    private(set) var customer: Customer?
     private(set) var accounts: [BankAccount] = []
     private(set) var isLoading = false
     private(set) var errorMessage: String?
     // Prevent multiple refresh operations from running simultaneously.
     private(set) var isRefreshing = false
+    var customer: Customer? {
+        customerStore.customer
+    }
     
     // MARK: - Dependencies
 
-    private let getCustomerUseCase: GetCustomerUseCase
-
-    init(getCustomerUseCase: GetCustomerUseCase) {
-        self.getCustomerUseCase = getCustomerUseCase
+    let customerStore: CustomerStore
+   
+    init(customerStore: CustomerStore) {
+        self.customerStore = customerStore
 
         // Account information is provided locally.
         self.accounts = MockAccountData.accounts
@@ -34,21 +36,14 @@ final class HomeViewModel {
     // MARK: - Data Loading
 
     func loadDashboard() async {
-        // Avoid duplicate requests while loading or after successful loading.
         guard !isLoading, customer == nil else { return }
-
+        
         isLoading = true
-        errorMessage = nil
-
-        defer {
-            isLoading = false
-        }
-
-        do {
-            customer = try await getCustomerUseCase.execute()
-        } catch {
-            errorMessage = error.localizedDescription
-        }
+        
+        await customerStore.loadCustomerIfNeeded()
+        
+        errorMessage = customerStore.errorMessage
+        isLoading = false
     }
 
     /// Refreshes dashboard data while keeping the existing dashboard visible.
@@ -64,13 +59,7 @@ final class HomeViewModel {
             isRefreshing = false
         }
 
-        do {
-            // Fetch the latest customer information.
-            customer = try await getCustomerUseCase.execute()
-        } catch {
-            // Preserve existing dashboard data if refreshing fails.
-            errorMessage = error.localizedDescription
-        }
+        await customerStore.refreshCustomer()
     }
 
     

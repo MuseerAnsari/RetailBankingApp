@@ -42,6 +42,8 @@
 		9C3A0EE230DC38750092791B /* HomeRoute.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0EE130DC38750092791B /* HomeRoute.swift */; };
 		9C3A0EE430DC38A60092791B /* HomeCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0EE330DC38A60092791B /* HomeCoordinator.swift */; };
 		9C3A0EE630DC3B6A0092791B /* AccountDetailsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0EE530DC3B6A0092791B /* AccountDetailsView.swift */; };
+		9C3A0EEB30DC57D80092791B /* CustomerStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0EEA30DC57D80092791B /* CustomerStore.swift */; };
+		9C3A0EED30DC58F10092791B /* ProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3A0EEC30DC58F10092791B /* ProfileViewModel.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -97,6 +99,8 @@
 		9C3A0EE130DC38750092791B /* HomeRoute.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeRoute.swift; sourceTree = "<group>"; };
 		9C3A0EE330DC38A60092791B /* HomeCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeCoordinator.swift; sourceTree = "<group>"; };
 		9C3A0EE530DC3B6A0092791B /* AccountDetailsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountDetailsView.swift; sourceTree = "<group>"; };
+		9C3A0EEA30DC57D80092791B /* CustomerStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomerStore.swift; sourceTree = "<group>"; };
+		9C3A0EEC30DC58F10092791B /* ProfileViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewModel.swift; sourceTree = "<group>"; };
 		9CFC025230DB939500CECB76 /* RetailBankingApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RetailBankingApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		9CFC025F30DB939700CECB76 /* RetailBankingAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RetailBankingAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		9CFC026930DB939700CECB76 /* RetailBankingAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RetailBankingAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -197,6 +201,7 @@
 			isa = PBXGroup;
 			children = (
 				9C3A0E9530DBC1620092791B /* ProfileView.swift */,
+				9C3A0EEC30DC58F10092791B /* ProfileViewModel.swift */,
 			);
 			path = Profile;
 			sourceTree = "<group>";
@@ -303,6 +308,7 @@
 		9C3A0EDE30DC0FDF0092791B /* Core */ = {
 			isa = PBXGroup;
 			children = (
+				9C3A0EE930DC57C80092791B /* Stores */,
 				9C3A0E9730DBC16C0092791B /* Components */,
 			);
 			path = Core;
@@ -323,6 +329,14 @@
 				9C3A0EE330DC38A60092791B /* HomeCoordinator.swift */,
 			);
 			path = Navigation;
+			sourceTree = "<group>";
+		};
+		9C3A0EE930DC57C80092791B /* Stores */ = {
+			isa = PBXGroup;
+			children = (
+				9C3A0EEA30DC57D80092791B /* CustomerStore.swift */,
+			);
+			path = Stores;
 			sourceTree = "<group>";
 		};
 		9CFC024930DB939500CECB76 = {
@@ -477,6 +491,7 @@
 				9C3A0ED730DBE9F50092791B /* MainTabView.swift in Sources */,
 				9C3A0EC230DBC4930092791B /* LoginUseCase.swift in Sources */,
 				9C3A0EE430DC38A60092791B /* HomeCoordinator.swift in Sources */,
+				9C3A0EEB30DC57D80092791B /* CustomerStore.swift in Sources */,
 				9C3A0E8330DBC0CF0092791B /* SplashView.swift in Sources */,
 				9C3A0ECD30DBCED30092791B /* GetCustomerUseCase.swift in Sources */,
 				9C3A0EB230DBC24B0092791B /* MockAccountData.swift in Sources */,
@@ -485,6 +500,7 @@
 				9C3A0E8830DBC0FA0092791B /* LoginViewModel.swift in Sources */,
 				9C3A0EAF30DBC22A0092791B /* NetworkClient.swift in Sources */,
 				9C3A0E7E30DBC09F0092791B /* AppCoordinator.swift in Sources */,
+				9C3A0EED30DC58F10092791B /* ProfileViewModel.swift in Sources */,
 				9C3A0EA130DBC1E40092791B /* CustomerDTO.swift in Sources */,
 				9C3A0EBF30DBC3C40092791B /* AuthenticationRepository.swift in Sources */,
 				9C3A0E9330DBC1500092791B /* CardsView.swift in Sources */,

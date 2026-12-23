@@ -7,17 +7,17 @@
 
 import SwiftUI
 
-
-import SwiftUI
-
 struct MainTabView: View {
+    
+    @State private var selectedTab = 0
 
     let viewModel: HomeViewModel
+    let profileViewModel: ProfileViewModel
     let coordinator: AppCoordinator
-
+    
     var body: some View {
-        TabView {
-
+        TabView(selection: $selectedTab) {
+            
             // Existing dashboard.
             HomeView(
                 viewModel: viewModel,
@@ -26,21 +26,21 @@ struct MainTabView: View {
             .tabItem {
                 Label("Home", systemImage: "house.fill")
             }
-
+            
             // Payments placeholder.
             PaymentsView()
                 .tabItem {
                     Label("Payments", systemImage: "arrow.left.arrow.right")
                 }
-
+            
             // Cards placeholder.
             CardsView()
                 .tabItem {
                     Label("Cards", systemImage: "creditcard")
                 }
-
-            // Profile placeholder.
-            ProfileView()
+            
+            // Profile Basic Info.
+            ProfileView(viewModel: profileViewModel)
                 .tabItem {
                     Label("Profile", systemImage: "person.crop.circle")
                 }

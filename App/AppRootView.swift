@@ -19,7 +19,8 @@ struct AppRootView: View {
     // They remain alive while AppRootView is alive.
     @State private var loginViewModel: LoginViewModel
     @State private var homeViewModel: HomeViewModel
-
+    @State private var profileViewModel: ProfileViewModel
+    
     init() {
 
         let coordinator = AppCoordinator()
@@ -28,7 +29,9 @@ struct AppRootView: View {
         // Store the coordinator in SwiftUI-managed state.
         _coordinator = State(initialValue: coordinator)
         _loginViewModel = State(initialValue: dependencies.makeLoginViewModel(coordinator: coordinator))
+        _profileViewModel = State(initialValue: dependencies.makeProfileViewModel(coordinator: coordinator))
         _homeViewModel = State(initialValue: dependencies.makeHomeViewModel())
+
     }
 
     var body: some View {
@@ -46,6 +49,7 @@ struct AppRootView: View {
             case .home:
                 MainTabView(
                     viewModel: homeViewModel,
+                    profileViewModel: profileViewModel,
                     coordinator: coordinator
                 )
             }
@@ -62,9 +66,12 @@ struct AppRootView: View {
     @MainActor
     private func initializeApplication() async {
         
-        // No persisted authentication session is required
-        // for the current assignment, so show the login screen.
-        coordinator.showLogin()
+        // Restore Home when a previous login is still active.
+        if coordinator.hasActiveSession {
+            coordinator.showHome()
+        } else {
+            coordinator.showLogin()
+        }
     }
     
 }

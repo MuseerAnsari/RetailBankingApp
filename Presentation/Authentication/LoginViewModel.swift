@@ -45,9 +45,8 @@ final class LoginViewModel {
                 password: password
             )
 
-            // Authentication succeeded.
-            // Ask the coordinator to display Home.
-            coordinator.showHome()
+            // Authentication succeeded. Persist the session and display Home.
+            coordinator.startSession()
 
         } catch {
             // Display authentication or validation errors.

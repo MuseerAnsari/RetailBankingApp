@@ -26,12 +26,7 @@ final class CustomerRepositoryImpl: CustomerRepository {
         }
 
         // Convert API DTO into a Domain Entity.
-        return Customer(
-            id: customerDTO.id,
-            name: customerDTO.name,
-            username: customerDTO.username,
-            email: customerDTO.email
-        )
+        return CustomerMapper.toDomain(customerDTO)
     }
 }
 
