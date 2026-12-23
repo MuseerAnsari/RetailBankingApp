@@ -9,10 +9,22 @@ import SwiftUI
 
 struct PaymentsView: View {
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        NavigationStack {
+            VStack(spacing: 16) {
+                Image(systemName: "arrow.left.arrow.right")
+                    .font(.system(size: 45))
+                    .foregroundStyle(.blue)
+
+                Text("Payments")
+                    .font(.title2.bold())
+
+                Text("Your payment activity will appear here.")
+                    .foregroundStyle(.secondary)
+                    .multilineTextAlignment(.center)
+            }
+            .padding()
+            .navigationTitle("Payments")
+        }
     }
 }
 
-#Preview {
-    PaymentsView()
-}

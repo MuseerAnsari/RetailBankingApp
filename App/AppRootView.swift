@@ -16,6 +16,8 @@ struct AppRootView: View {
 
     // Keep one LoginViewModel instance during the root view's lifetime.
     @State private var loginViewModel: LoginViewModel
+    
+    @State private var homeViewModel: HomeViewModel
 
     init() {
 
@@ -30,6 +32,10 @@ struct AppRootView: View {
             initialValue: dependencies.makeLoginViewModel(
                 coordinator: coordinator
             )
+        )
+        
+        _homeViewModel = State(
+            initialValue: dependencies.makeHomeViewModel()
         )
     }
 
@@ -46,7 +52,10 @@ struct AppRootView: View {
                 LoginView(viewModel: loginViewModel)
 
             case .home:
-                HomeView(coordinator: coordinator)
+                MainTabView(
+                    viewModel: homeViewModel,
+                    coordinator: coordinator
+                )
             }
         }
         // Animate transitions between Login and Home.

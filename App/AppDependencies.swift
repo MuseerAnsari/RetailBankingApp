@@ -34,4 +34,12 @@ final class AppDependencies {
             coordinator: coordinator
         )
     }
+    
+    
+    func makeHomeViewModel() -> HomeViewModel {
+        HomeViewModel(
+            getCustomerUseCase: getCustomerUseCase
+        )
+    }
+
 }

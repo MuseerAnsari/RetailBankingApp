@@ -9,10 +9,21 @@ import SwiftUI
 
 struct CardsView: View {
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
-    }
-}
+        NavigationStack {
+            VStack(spacing: 16) {
+                Image(systemName: "creditcard")
+                    .font(.system(size: 45))
+                    .foregroundStyle(.blue)
 
-#Preview {
-    CardsView()
+                Text("My Cards")
+                    .font(.title2.bold())
+
+                Text("Your debit and credit cards will appear here.")
+                    .foregroundStyle(.secondary)
+                    .multilineTextAlignment(.center)
+            }
+            .padding()
+            .navigationTitle("Cards")
+        }
+    }
 }

@@ -1,0 +1,49 @@
+//
+//  MainTabView.swift
+//  RetailBankingApp
+//
+//  Created by Museer Ansari on 23/12/26.
+//
+
+import SwiftUI
+
+
+import SwiftUI
+
+struct MainTabView: View {
+
+    let viewModel: HomeViewModel
+    let coordinator: AppCoordinator
+
+    var body: some View {
+        TabView {
+
+            // Existing dashboard.
+            HomeView(
+                viewModel: viewModel,
+                coordinator: coordinator
+            )
+            .tabItem {
+                Label("Home", systemImage: "house.fill")
+            }
+
+            // Payments placeholder.
+            PaymentsView()
+                .tabItem {
+                    Label("Payments", systemImage: "arrow.left.arrow.right")
+                }
+
+            // Cards placeholder.
+            CardsView()
+                .tabItem {
+                    Label("Cards", systemImage: "creditcard")
+                }
+
+            // Profile placeholder.
+            ProfileView()
+                .tabItem {
+                    Label("Profile", systemImage: "person.crop.circle")
+                }
+        }
+    }
+}

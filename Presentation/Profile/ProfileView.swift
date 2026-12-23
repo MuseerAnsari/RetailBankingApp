@@ -9,10 +9,21 @@ import SwiftUI
 
 struct ProfileView: View {
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
-    }
-}
+        NavigationStack {
+            VStack(spacing: 16) {
+                Image(systemName: "person.crop.circle")
+                    .font(.system(size: 55))
+                    .foregroundStyle(.blue)
 
-#Preview {
-    ProfileView()
+                Text("My Profile")
+                    .font(.title2.bold())
+
+                Text("Manage your personal information.")
+                    .foregroundStyle(.secondary)
+                    .multilineTextAlignment(.center)
+            }
+            .padding()
+            .navigationTitle("Profile")
+        }
+    }
 }
