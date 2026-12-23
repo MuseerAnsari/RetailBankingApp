@@ -7,6 +7,7 @@
 
 import Foundation
 
+/// Validates credentials before delegating authentication to the repository.
 struct LoginUseCase {
 
     private let repository: AuthenticationRepository
@@ -15,6 +16,7 @@ struct LoginUseCase {
         self.repository = repository
     }
 
+    /// Authenticates a user after rejecting blank username or password values.
     func execute(username: String, password: String) async throws {
 
         guard !username.trimmingCharacters(
@@ -34,6 +36,7 @@ struct LoginUseCase {
     }
 }
 
+/// Errors that can be shown when login validation or authentication fails.
 enum LoginError: LocalizedError {
     case emptyUsername
     case emptyPassword

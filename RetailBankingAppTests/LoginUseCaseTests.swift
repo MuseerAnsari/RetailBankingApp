@@ -62,6 +62,52 @@ struct LoginUseCaseTests {
         #expect(!repository.loginCalled)
     }
 
+    @Test("Login rejects a whitespace-only username")
+    func loginWithWhitespaceUsernameFails() async {
+        let repository = await FakeAuthenticationRepository()
+        let useCase = await LoginUseCase(repository: repository)
+
+        await #expect(throws: LoginError.emptyUsername) {
+            try await useCase.execute(
+                username: "   ",
+                password: "Password123"
+            )
+        }
+
+        #expect(!repository.loginCalled)
+    }
+
+    @Test("Login rejects an empty password")
+    func loginWithEmptyPasswordFails() async {
+        let repository = await FakeAuthenticationRepository()
+        let useCase = await LoginUseCase(repository: repository)
+
+        await #expect(throws: LoginError.emptyPassword) {
+            try await useCase.execute(
+                username: "testuser",
+                password: ""
+            )
+        }
+
+        #expect(!repository.loginCalled)
+    }
+
+    @Test("Login propagates repository authentication failures")
+    func loginWithInvalidCredentialsFails() async {
+        let repository = await FakeAuthenticationRepository()
+        repository.shouldFail = true
+        let useCase = await LoginUseCase(repository: repository)
+
+        await #expect(throws: LoginError.invalidCredentials) {
+            try await useCase.execute(
+                username: "testuser",
+                password: "wrong-password"
+            )
+        }
+
+        #expect(repository.loginCalled)
+    }
+
     @Test("Logout clears the persisted session")
     @MainActor
     func logoutClearsPersistedSession() {

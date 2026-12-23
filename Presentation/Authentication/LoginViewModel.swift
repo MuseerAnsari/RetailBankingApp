@@ -7,6 +7,7 @@
 
 import Foundation
 
+/// Coordinates login form state and authentication actions for the login screen.
 @MainActor
 @Observable
 final class LoginViewModel {
@@ -27,6 +28,7 @@ final class LoginViewModel {
         self.coordinator = coordinator
     }
 
+    /// Attempts login and starts an application session on success.
     func login() async {
 
         // Prevent multiple login requests.
@@ -48,6 +50,8 @@ final class LoginViewModel {
             // Authentication succeeded. Persist the session and display Home.
             coordinator.startSession()
 
+        } catch is CancellationError {
+            // A cancelled task is not a failed login attempt.
         } catch {
             // Display authentication or validation errors.
             errorMessage = error.localizedDescription

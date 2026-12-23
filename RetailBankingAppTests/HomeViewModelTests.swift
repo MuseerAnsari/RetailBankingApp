@@ -77,4 +77,42 @@ struct HomeViewModelTests {
         #expect(!viewModel.isLoading)
         #expect(viewModel.accounts.count == 3)
     }
+
+    @Test("Dashboard exposes refresh failures")
+    @MainActor
+    func refreshDashboardHandlesFailure() async {
+        let repository = FakeCustomerRepository()
+        repository.result = .success(makeCustomer())
+
+        let useCase = GetCustomerUseCase(repository: repository)
+        let customerStore = CustomerStore(getCustomerUseCase: useCase)
+        let viewModel = HomeViewModel(customerStore: customerStore)
+
+        await viewModel.loadDashboard()
+        repository.result = .failure(CustomerRepositoryError.customerNotFound)
+        await viewModel.refreshDashboard()
+
+        #expect(viewModel.customer != nil)
+        #expect(viewModel.errorMessage != nil)
+        #expect(!viewModel.isRefreshing)
+    }
+
+    @Test("Dashboard retry recovers after a failure")
+    @MainActor
+    func retryRecoversAfterFailure() async {
+        let repository = FakeCustomerRepository()
+        repository.result = .failure(CustomerRepositoryError.customerNotFound)
+
+        let useCase = GetCustomerUseCase(repository: repository)
+        let customerStore = CustomerStore(getCustomerUseCase: useCase)
+        let viewModel = HomeViewModel(customerStore: customerStore)
+
+        await viewModel.loadDashboard()
+        repository.result = .success(makeCustomer())
+        await viewModel.retry()
+
+        #expect(viewModel.customer?.name == "Leanne Graham")
+        #expect(viewModel.errorMessage == nil)
+        #expect(!viewModel.isLoading)
+    }
 }

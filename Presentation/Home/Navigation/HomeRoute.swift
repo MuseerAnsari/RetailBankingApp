@@ -7,6 +7,7 @@
 
 import Foundation
 
+/// Destinations reachable from the Home feature's navigation stack.
 enum HomeRoute: Hashable {
     case accountDetails(BankAccount)
 }

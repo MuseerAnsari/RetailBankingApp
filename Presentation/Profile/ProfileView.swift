@@ -137,7 +137,7 @@ struct ProfileView: View {
     // MARK: - Error State
     private func errorView(message: String) -> some View {
         ErrorView(
-            title: "Unable to Load Dashboard",
+            title: "Unable to Load Profile",
             message: message,
             buttonTitle: "Try Again"
         ) {

@@ -43,6 +43,29 @@ struct HomeView: View {
             // Fetch customer information when Home first appears.
             await viewModel.loadDashboard()
         }
+        .alert(
+            "Unable to Refresh Dashboard",
+            isPresented: Binding(
+                get: { viewModel.customer != nil && viewModel.errorMessage != nil },
+                set: { isPresented in
+                    if !isPresented {
+                        viewModel.clearError()
+                    }
+                }
+            ),
+            presenting: viewModel.errorMessage
+        ) { _ in
+            Button("Try Again") {
+                Task {
+                    await viewModel.refreshDashboard()
+                }
+            }
+            Button("Dismiss", role: .cancel) {
+                viewModel.clearError()
+            }
+        } message: { message in
+            Text(message)
+        }
     }
     
     // MARK: - Dashboard

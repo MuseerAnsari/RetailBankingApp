@@ -8,6 +8,10 @@
 import Foundation
 import Observation
 
+/// Owns the customer data shared by customer-facing screens.
+///
+/// The store serializes loading state and exposes the last error so multiple
+/// views can present consistent customer information and retry behavior.
 @MainActor
 @Observable
 final class CustomerStore {
@@ -35,6 +39,8 @@ final class CustomerStore {
 
         do {
             customer = try await getCustomerUseCase.execute()
+        } catch is CancellationError {
+            // Cancellation is expected when a view disappears; do not show it as an error.
         } catch {
             errorMessage = error.localizedDescription
         }
@@ -53,11 +59,14 @@ final class CustomerStore {
 
         do {
             customer = try await getCustomerUseCase.execute()
+        } catch is CancellationError {
+            // Cancellation is expected when a view disappears; do not show it as an error.
         } catch {
             errorMessage = error.localizedDescription
         }
     }
     
+    /// Removes the cached customer after the authenticated session ends.
     func clearUser() {
         customer = nil
     }

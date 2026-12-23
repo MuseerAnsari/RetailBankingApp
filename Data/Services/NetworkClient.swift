@@ -21,10 +21,27 @@ final class NetworkClient {
 
         let request = URLRequest(url: url)
 
-        // Execute the HTTP request asynchronously.
-        let (data, response) = try await session.data(
-            for: request
-        )
+        // Execute the HTTP request asynchronously and normalize transport failures.
+        let (data, response): (Data, URLResponse)
+        do {
+            (data, response) = try await session.data(for: request)
+        } catch is CancellationError {
+            throw CancellationError()
+        } catch let error as URLError {
+            switch error.code {
+            case .cancelled:
+                throw CancellationError()
+            case .timedOut:
+                throw NetworkError.timedOut
+            case .notConnectedToInternet, .networkConnectionLost,
+                 .cannotFindHost, .cannotConnectToHost:
+                throw NetworkError.unavailable
+            default:
+                throw NetworkError.requestFailed
+            }
+        } catch {
+            throw NetworkError.requestFailed
+        }
 
         // Ensure the server returned a valid HTTP response.
         guard let httpResponse = response as? HTTPURLResponse else {
@@ -52,6 +69,9 @@ enum NetworkError: LocalizedError {
 
     case invalidURL
     case invalidResponse
+    case unavailable
+    case timedOut
+    case requestFailed
     case httpError(statusCode: Int)
     case decodingFailed
 
@@ -64,6 +84,15 @@ enum NetworkError: LocalizedError {
 
         case .invalidResponse:
             return "Invalid server response."
+
+        case .unavailable:
+            return "No internet connection. Check your connection and try again."
+
+        case .timedOut:
+            return "The request timed out. Please try again."
+
+        case .requestFailed:
+            return "Unable to connect to the server. Please try again."
 
         case .httpError(let statusCode):
             return "Server error: \(statusCode)."

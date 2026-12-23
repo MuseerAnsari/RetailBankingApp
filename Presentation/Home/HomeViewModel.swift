@@ -7,6 +7,7 @@
 
 import Foundation
 
+/// Provides dashboard state and loading actions for the Home screen.
 @MainActor
 @Observable
 final class HomeViewModel {
@@ -35,6 +36,7 @@ final class HomeViewModel {
 
     // MARK: - Data Loading
 
+    /// Loads customer data once for the initial dashboard presentation.
     func loadDashboard() async {
         guard !isLoading, customer == nil else { return }
         
@@ -60,11 +62,18 @@ final class HomeViewModel {
         }
 
         await customerStore.refreshCustomer()
+        errorMessage = customerStore.errorMessage
+    }
+
+    /// Clears a refresh error after it has been acknowledged by the user.
+    func clearError() {
+        errorMessage = nil
     }
 
     
     // MARK: - Retry
 
+    /// Retries the initial dashboard load after an error.
     func retry() async {
         await loadDashboard()
     }

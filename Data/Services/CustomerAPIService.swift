@@ -7,6 +7,7 @@
 
 import Foundation
 
+/// Provides customer-specific API operations.
 final class CustomerAPIService {
 
     private let networkClient: NetworkClient

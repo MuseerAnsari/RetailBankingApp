@@ -7,6 +7,7 @@
 
 import Foundation
 
+/// Adapts the customer API service to the domain repository contract.
 final class CustomerRepositoryImpl: CustomerRepository {
 
     private let apiService: CustomerAPIService
@@ -15,6 +16,7 @@ final class CustomerRepositoryImpl: CustomerRepository {
         self.apiService = apiService
     }
 
+    /// Fetches and maps the first available API customer to a domain entity.
     func getCustomer() async throws -> Customer {
 
         // Fetch all users from the API.
@@ -30,6 +32,7 @@ final class CustomerRepositoryImpl: CustomerRepository {
     }
 }
 
+/// Errors raised while translating API customer data into domain data.
 enum CustomerRepositoryError: LocalizedError {
 
     case customerNotFound

@@ -18,6 +18,7 @@ struct CustomerDTO: Decodable {
     let website: String
 }
 
+/// Address payload nested inside the customer API response.
 struct AddressDTO: Decodable {
     let street: String
     let suite: String
@@ -25,7 +26,9 @@ struct AddressDTO: Decodable {
     let zipcode: String
 }
 
+/// Converts transport models into domain entities at the data-layer boundary.
 enum CustomerMapper {
+    /// Maps an API customer and its nested address into the domain representation.
     static func toDomain(_ dto: CustomerDTO) -> Customer {
         return Customer(
             id: dto.id,
