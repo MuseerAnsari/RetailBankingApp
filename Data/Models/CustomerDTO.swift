@@ -6,3 +6,11 @@
 //
 
 import Foundation
+
+/// Represents the customer data received from the API.
+struct CustomerDTO: Decodable {
+    let id: Int
+    let name: String
+    let username: String
+    let email: String
+}

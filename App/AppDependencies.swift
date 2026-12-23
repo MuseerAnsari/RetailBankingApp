@@ -9,17 +9,19 @@
 final class AppDependencies {
 
     private let loginUseCase: LoginUseCase
-
+    private let getCustomerUseCase: GetCustomerUseCase
+    
     init() {
 
         // Create authentication repository.
-        let authenticationRepository =
-            MockAuthenticationRepository()
-
+        let authenticationRepository = MockAuthenticationRepository()
         // Inject repository into the login use case.
-        self.loginUseCase = LoginUseCase(
-            repository: authenticationRepository
-        )
+        self.loginUseCase = LoginUseCase(repository: authenticationRepository)
+        
+        let networkClient = NetworkClient()
+        let customerAPIService = CustomerAPIService(networkClient: networkClient)
+        let customerRepository = CustomerRepositoryImpl(apiService: customerAPIService)
+        self.getCustomerUseCase = GetCustomerUseCase(repository: customerRepository)
     }
 
     /// Creates LoginViewModel with its required dependencies.

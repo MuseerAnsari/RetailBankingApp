@@ -38,7 +38,10 @@ struct AppRootView: View {
         Group {
 
             switch coordinator.route {
-
+                
+            case .splash:
+                SplashView()
+                
             case .login:
                 LoginView(viewModel: loginViewModel)
 
@@ -48,6 +51,20 @@ struct AppRootView: View {
         }
         // Animate transitions between Login and Home.
         .animation(.easeInOut, value: coordinator.route)
+        
+        // Start application initialization when the root appears.
+        .task {
+            await initializeApplication()
+        }
     }
+    
+    @MainActor
+    private func initializeApplication() async {
+        
+        // No artificial delay or unnecessary network request.
+        // For this assignment, there is no persisted session.
+        coordinator.showLogin()
+    }
+    
 }
 
