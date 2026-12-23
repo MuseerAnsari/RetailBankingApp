@@ -8,6 +8,9 @@ The application demonstrates clean architecture, MVVM, REST API integration, moc
 ## Media
 https://github.com/user-attachments/assets/71df3720-2ee6-48fb-af09-b6dd8d1adfa0
 
+https://github.com/user-attachments/assets/c91e2bea-860e-4148-a07d-d19258bc39ec
+
+
 ## Features
 - Native iOS Launch Screen.
 - Login with mock authentication.
