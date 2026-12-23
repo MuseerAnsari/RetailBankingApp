@@ -11,8 +11,8 @@ import Foundation
 @Observable
 final class LoginViewModel {
 
-    var username = "testuser"
-    var password = "Password123"
+    var username = ""
+    var password = ""
     var errorMessage: String?
     var isLoading = false
 
