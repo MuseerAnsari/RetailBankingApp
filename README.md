@@ -5,6 +5,9 @@
 RetailBanking is a simplified retail banking iOS application developed using Swift and SwiftUI as part of an iOS coding assessment.
 The application demonstrates clean architecture, MVVM, REST API integration, mock authentication, account summaries, bottom tab navigation, and unit testing.
 
+## Media
+https://github.com/user-attachments/assets/71df3720-2ee6-48fb-af09-b6dd8d1adfa0
+
 ## Features
 - Native iOS Launch Screen.
 - Login with mock authentication.
